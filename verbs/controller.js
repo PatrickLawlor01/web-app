@@ -62,6 +62,11 @@ import { Conjugator_IV_D1_e } from '../conjugators/conj-IV-D1.js';
 import { Conjugator_IV_D2_e } from '../conjugators/conj-IV-D2.js';
 import { Conjugator_IV_W1_e } from '../conjugators/conj-IV-W1.js';
 import { Conjugator_IV_W4_e } from '../conjugators/conj-IV-W4.js';
+import { Conjugator_V_S1_e } from '../conjugators/conj-V-S1.js';
+import { Conjugator_V_A1_e } from '../conjugators/conj-V-A1.js';
+import { Conjugator_V_H2_e } from '../conjugators/conj-V-H2.js';
+import { Conjugator_V_D2_e } from '../conjugators/conj-V-D2.js';
+import { Conjugator_V_W1_e } from '../conjugators/conj-V-W1.js';
 
 
 const conjMap = {
@@ -125,7 +130,12 @@ const conjMap = {
     'IV-D1': Conjugator_IV_D1_e,
     'IV-D2': Conjugator_IV_D2_e,
     'IV-W1': Conjugator_IV_W1_e,
-    'IV-W4': Conjugator_IV_W4_e
+    'IV-W4': Conjugator_IV_W4_e,
+    'V-S1': Conjugator_V_S1_e,
+    'V-A1': Conjugator_V_A1_e,
+    'V-H2': Conjugator_V_H2_e,
+    'V-D2': Conjugator_V_D2_e,
+    'V-W1': Conjugator_V_W1_e
 };
 
 
